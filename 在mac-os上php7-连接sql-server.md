@@ -5,6 +5,13 @@ brew tap homebrew/core
 brew install php@7.2</code></pre>
 ## overwrite system php version
 <pre><code>brew link --force --overwrite php@7.2</code></pre>
+or
+<pre><code>
+vim ~/.bash_profile
+# add below
+export PATH="/usr/local/opt/php@7.2/bin:$PATH"
+export PATH="/usr/local/opt/php@7.2/sbin:$PATH"
+</code></pre>
 # 2、Install the PHP drivers for Microsoft SQL Server
 <pre><code>
 sudo pecl install sqlsrv
