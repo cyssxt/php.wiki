@@ -3,6 +3,8 @@ refer：https://docs.microsoft.com/en-us/sql/connect/php/installation-tutorial-l
 <pre><code>brew tap
 brew tap homebrew/core
 brew install php@7.2</code></pre>
+## overwrite system php version
+<pre><code>brew link --force --overwrite php@7.2</code></pre>
 # 2、Install the PHP drivers for Microsoft SQL Server
 <pre><code>
 sudo pecl install sqlsrv
